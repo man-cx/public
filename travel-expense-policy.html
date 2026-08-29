@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>思筑工程数字科技（上海）有限公司文件 — 差旅及费用报销管理制度</title>
+<style>
+  * { box-sizing:border-box; }
+  body {
+    margin:0; background:#e9e6de; color:#111;
+    font-family:"SimSun","宋体","Songti SC",serif; font-size:15px; line-height:1.95;
+  }
+  .page {
+    max-width:760px; margin:28px auto; background:#fff;
+    padding:56px 68px 44px; box-shadow:0 4px 18px rgba(0,0,0,.12);
+  }
+
+  /* 红头 */
+  .red-head {
+    text-align:center; color:#d40000; letter-spacing:.12em;
+    font:900 30px/1.35 "SimHei","黑体","Heiti SC","PingFang SC",sans-serif;
+  }
+  .red-line { border:0; border-top:2px solid #d40000; margin:14px 0 8px; }
+  .doc-no { text-align:center; font-size:13px; color:#333; margin:0 0 22px; }
+
+  h1 {
+    text-align:center; margin:0 0 8px; font-size:24px; letter-spacing:.06em;
+    font-family:"SimHei","黑体","Heiti SC","PingFang SC",sans-serif; font-weight:900;
+  }
+  .doc-meta { text-align:center; font-size:12.5px; color:#666; margin-bottom:30px; }
+
+  .chapter {
+    text-align:center; margin:34px 0 10px; font-size:17px; font-weight:900;
+    font-family:"SimHei","黑体","Heiti SC","PingFang SC",sans-serif;
+  }
+  .clause { text-indent:2em; margin:0 0 6px; text-align:justify; }
+  .clause b.art { font-family:"SimHei","黑体","Heiti SC",sans-serif; }
+
+  .attach-title { margin:36px 0 4px; text-align:center; font-size:16px; font-weight:900; font-family:"SimHei","黑体","Heiti SC",sans-serif; }
+
+  table { width:100%; border-collapse:collapse; margin:14px 0; font-size:13px; }
+  th, td { border:1px solid #8a8a8a; padding:7px 10px; text-align:left; vertical-align:top; }
+  th { background:#f4f2ec; font-family:"SimHei","黑体","Heiti SC",sans-serif; font-size:12.5px; text-align:center; }
+  td.id { text-align:center; white-space:nowrap; font-family:"SimSun","宋体",serif; font-weight:700; width:64px; }
+  td.check { color:#1a6b3c; font-weight:700; }
+  td.warn { color:#b45309; font-weight:700; }
+
+  /* 落款 */
+  .sign { margin-top:44px; text-align:right; }
+  .sign p { margin:0; padding-right:8px; }
+  .dist {
+    margin-top:34px; border-top:1px solid #999; padding-top:6px;
+    font-size:12.5px; color:#444;
+  }
+  .dist p { margin:0; }
+
+  /* 内部工作稿 */
+  .internal { border-top:3px double #b45309; margin-top:52px; }
+  .internal .tag {
+    display:block; text-align:center; margin:26px 0 4px;
+    color:#b45309; font:900 15px/1.5 "SimHei","黑体","Heiti SC",sans-serif;
+    letter-spacing:.08em;
+  }
+  .internal .note { text-indent:2em; font-size:13px; color:#444; margin:0 0 14px; }
+  .verdict-box {
+    margin:14px 0; padding:10px 16px; border:1px solid #1a6b3c; background:#f4f9f5;
+    font-size:13.5px;
+  }
+  .replay-box {
+    margin:14px 0; padding:10px 16px; border:1px solid #c98a3d; background:#fdf6ec;
+    font-size:13.5px;
+  }
+  .replay-box p, .verdict-box p { margin:3px 0; text-indent:0; }
+
+  @media print {
+    body { background:#fff; }
+    .page { box-shadow:none; margin:0; max-width:none; padding:0; }
+    .internal { page-break-before:always; }
+    .clause, table, .attach-title { break-inside:avoid; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+  <div class="red-head">思筑工程数字科技（上海）有限公司文件</div>
+  <hr class="red-line">
+  <p class="doc-no">思筑财〔2026〕1号</p>
+  <h1>差旅及费用报销管理制度</h1>
+  <p class="doc-meta">（2026年6月1日发布并施行）</p>
+
+  <p class="chapter">第一章&nbsp;&nbsp;总&nbsp;&nbsp;则</p>
+  <p class="clause"><b class="art">第一条</b>&nbsp;为规范公司差旅及业务招待费用的报销标准与审批流程，控制费用支出，特制定本制度。</p>
+  <p class="clause"><b class="art">第二条</b>&nbsp;本制度适用于全体员工因公出差产生的交通、住宿、市内交通及业务招待费用。</p>
+  <p class="clause"><b class="art">第三条</b>&nbsp;差旅费用实行实报实销制。员工凭合规票据按本制度标准报销；超标准部分由个人自理，事前特批的除外。</p>
+  <p class="clause"><b class="art">第四条</b>&nbsp;本制度由财务部负责解释与维护。各项费用标准预置于 SAP S/4HANA 差旅标准主数据，由系统自动比对执行。</p>
+
+  <p class="chapter">第二章&nbsp;&nbsp;出差申请与报销流程</p>
+  <p class="clause"><b class="art">第五条</b>&nbsp;员工出差须事前在 CRM（C4C）中创建客户拜访记录，载明行程、参与人与业务目的。无拜访记录的差旅费用不予报销。</p>
+  <p class="clause"><b class="art">第六条</b>&nbsp;员工应于出差结束之日起十个工作日内提交报销单；逾期提交的，须由部门负责人书面说明原因。</p>
+  <p class="clause"><b class="art">第七条</b>&nbsp;报销单须经直属上级审批、财务核验后，由财务提出过帐指示入 SAP S/4HANA 账务系统。</p>
+
+  <p class="chapter">第三章&nbsp;&nbsp;交通费标准</p>
+  <p class="clause"><b class="art">第八条</b>&nbsp;出差乘坐铁路交通工具的，高铁/动车二等座为报销上限（全体职级统一）；普通列车限硬卧。</p>
+  <p class="clause"><b class="art">第九条</b>&nbsp;铁路电子客票须核验席别字段；超出标准席别（一等座、商务座等）的部分不予报销。</p>
+  <p class="clause"><b class="art">第十条</b>&nbsp;乘坐飞机仅限单程超过六小时或事前特批情形，报销时须附审批记录。</p>
+  <p class="clause"><b class="art">第十一条</b>&nbsp;市内交通费实报实销；打车票据须注明起讫点与事由，网约车、出租车发票按实际发生金额核验。</p>
+
+  <p class="chapter">第四章&nbsp;&nbsp;住宿费标准</p>
+  <p class="clause"><b class="art">第十二条</b>&nbsp;住宿费按城市分档报销：一线城市（北京、上海、广州、深圳）每间每晚不超过人民币900元；其他城市每间每晚不超过人民币600元。</p>
+  <p class="clause"><b class="art">第十三条</b>&nbsp;住宿费须取得增值税专用发票，发票抬头为公司全称。</p>
+  <p class="clause"><b class="art">第十四条</b>&nbsp;住宿费超出标准的，超出部分由个人自理；因客户安排等特殊情形事前申请的，按批准额度报销。</p>
+
+  <p class="chapter">第五章&nbsp;&nbsp;业务招待费（客户餐费）标准</p>
+  <p class="clause"><b class="art">第十五条</b>&nbsp;客户业务招待餐费按人均不超过人民币300元/次（含酒水饮料）的标准报销。</p>
+  <p class="clause"><b class="art">第十六条</b>&nbsp;业务招待中，公司陪同人员不得超过客户参加人数。</p>
+  <p class="clause"><b class="art">第十七条</b>&nbsp;业务招待餐费须完整列明每位参加人的姓名、所在单位及职务、与我方业务关系。缺少参加人信息的餐费不予报销，须当场补充。</p>
+  <p class="clause"><b class="art">第十八条</b>&nbsp;业务招待费须关联客户及商机/拜访记录，并注明业务目的。</p>
+  <p class="clause"><b class="art">第十九条</b>&nbsp;餐饮发票可为普通发票，报销金额须与参加人数及标准相符。</p>
+
+  <p class="chapter">第六章&nbsp;&nbsp;报销凭证要求</p>
+  <p class="clause"><b class="art">第二十条</b>&nbsp;发票抬头须为「思筑工程数字科技（上海）有限公司」，发票金额与报销金额一致。</p>
+  <p class="clause"><b class="art">第二十一条</b>&nbsp;每项费用均须附原始票据（电子客票、电子发票均可）。</p>
+  <p class="clause"><b class="art">第二十二条</b>&nbsp;票据发生日期须在批准的出差期间内。</p>
+
+  <p class="chapter">第七章&nbsp;&nbsp;合规检查规则</p>
+  <p class="clause"><b class="art">第二十三条</b>&nbsp;报销单提交前，系统自动执行票据完整性、日期连续性、金额标准、业务关联、餐费合规五项检查（见附表1）；检查未通过的，系统阻断提交并提示修正。</p>
+  <p class="clause"><b class="art">第二十四条</b>&nbsp;报销单提交后，系统按本制度第三章至第五章的标准逐条比对，生成核验记录随报销单交财务核验。</p>
+  <p class="clause"><b class="art">第二十五条</b>&nbsp;餐费缺少参加人信息的，系统当场追问申请人补充；仍未补充的，不予报销。</p>
+
+  <p class="chapter">第八章&nbsp;&nbsp;附&nbsp;&nbsp;则</p>
+  <p class="clause"><b class="art">第二十六条</b>&nbsp;本制度自2026年6月1日起施行。</p>
+  <p class="clause"><b class="art">第二十七条</b>&nbsp;本制度的修订须经财务部提案、公司管理层批准，并更新版本号。未列明情形由财务部按本制度原则解释。</p>
+
+  <p class="attach-title">附表1&nbsp;&nbsp;合规自动检查规则表</p>
+  <table>
+    <tr><th style="width:64px">编号</th><th>检查项</th><th>依据条款</th><th>不通过时的动作</th></tr>
+    <tr><td class="id">C-01</td><td>票据完整性</td><td>第二十一条</td><td>阻断提交，提示补附件</td></tr>
+    <tr><td class="id">C-02</td><td>日期连续性</td><td>第二十二条</td><td>阻断提交，提示核实日期</td></tr>
+    <tr><td class="id">C-03</td><td>金额标准</td><td>第八、九、十一条 · 第十二条 · 第十五条</td><td>阻断提交，超标准部分剔除</td></tr>
+    <tr><td class="id">C-04</td><td>业务关联</td><td>第五条 · 第十八条</td><td>阻断提交，提示关联客户/商机/拜访</td></tr>
+    <tr><td class="id">C-05</td><td>餐费合规</td><td>第十六条 · 第十七条</td><td>提交前当场追问补充参加人；仍缺失则不予报销</td></tr>
+  </table>
+
+  <div class="sign">
+    <p>思筑工程数字科技（上海）有限公司</p>
+    <p>财务部</p>
+    <p>二〇二六年六月一日</p>
+  </div>
+
+  <div class="dist">
+    <p>抄送：公司管理层、各部门。</p>
+    <p>存档：财务部。</p>
+  </div>
+
+  <div class="internal">
+    <span class="tag">附：内部演示工作稿（不随正式文件外发）</span>
+    <p class="note">本部分为 TOPIC-019 演示内部配套材料：规则编号与条款的映射（供 LLM 校验时引用），以及报销单 ER-2026-0801 与本制度的逐条比对口径（数据见 demo-01/demo-data-01.md §5.2/§5.3/§5.5）。</p>
+
+    <p class="attach-title">附表2&nbsp;&nbsp;规则编号 ↔ 条款映射（LLM 引用口径）</p>
+    <table>
+      <tr><th style="width:64px">规则编号</th><th>对应条款</th><th style="width:64px">规则编号</th><th>对应条款</th></tr>
+      <tr><td class="id">P-01</td><td>第五条</td><td class="id">M-01</td><td>第十五条</td></tr>
+      <tr><td class="id">P-02</td><td>第六条</td><td class="id">M-02</td><td>第十六条</td></tr>
+      <tr><td class="id">P-03</td><td>第七条</td><td class="id">M-03</td><td>第十七条</td></tr>
+      <tr><td class="id">T-01</td><td>第八条</td><td class="id">M-04</td><td>第十八条</td></tr>
+      <tr><td class="id">T-02</td><td>第九条</td><td class="id">M-05</td><td>第十九条</td></tr>
+      <tr><td class="id">T-03</td><td>第十条</td><td class="id">R-01</td><td>第二十条</td></tr>
+      <tr><td class="id">T-04</td><td>第十一条</td><td class="id">R-02</td><td>第二十一条</td></tr>
+      <tr><td class="id">H-01</td><td>第十二条</td><td class="id">R-03</td><td>第二十二条</td></tr>
+      <tr><td class="id">H-02</td><td>第十三条</td><td class="id">C-01~05</td><td>附表1</td></tr>
+      <tr><td class="id">H-03</td><td>第十四条</td><td class="id">—</td><td>—</td></tr>
+    </table>
+
+    <p class="attach-title">附表3&nbsp;&nbsp;演示比对口径（S3.09 · 对照 demo-data-01）</p>
+    <p class="note">报销单 ER-2026-0801：张睿 · 6 条费用 · 合计 ¥1,885.99（demo-01/demo-data-01.md §5.2/§5.4）。以下为按本制度条款逐条校验的预期结论 — 与 master-scripts S3.09 结果逐字一致。</p>
+    <table>
+      <tr><th>报销项（demo-data-01 §5.2）</th><th style="width:80px">金额</th><th style="width:225px">适用条款</th><th>校验结论</th></tr>
+      <tr><td>火车票1 — G644 上海虹桥→南京南，二等座，8/10</td><td>¥153.00</td><td>第八、九条 · 第二十二条（T-01/T-02/R-03）</td><td class="check">✅ 席别符合差旅标准</td></tr>
+      <tr><td>火车票2 — D9 南京→上海南，二等座，8/11</td><td>¥73.00</td><td>第八、九条 · 第二十二条（T-01/T-02/R-03）</td><td class="check">✅ 席别符合差旅标准</td></tr>
+      <tr><td>酒店 — 南京轩和酒店，专票，8/10</td><td>¥403.92</td><td>第十二条 其他城市 ≤¥600/晚 · 第十三条（H-01/H-02）</td><td class="check">✅ 在住宿标准内</td></tr>
+      <tr><td>市内交通 — 客运服务费，8/10–11</td><td>¥65.07</td><td>第十一条 · 第二十二条（T-04/R-03）</td><td class="check">✅ 实报实销，日期在出差期间内</td></tr>
+      <tr><td>出租车 — 上海大众出行，8/10–11</td><td>¥21.00</td><td>第十一条 · 第二十二条（T-04/R-03）</td><td class="check">✅ 实报实销，日期在出差期间内</td></tr>
+      <tr><td>餐费 — 南京宴天下酒店，5 人商务简餐，8/10 晚</td><td>¥1,170.00</td><td>第十五条 ¥234/人 ≤ ¥300 · 第十六条 陪同1≤客户4 · 第十七条 · 第十八条（M-01/M-02/M-03/M-04）</td><td class="check">✅ 参加人已补齐，符合客户餐费标准</td></tr>
+    </table>
+
+    <div class="replay-box">
+      <p><b>S3.06 → S3.07 合规钩子回放（demo-data-01 §5.3/§5.5）：</b></p>
+      <p>· S3.06 系统检查：餐费 <span class="warn">❌ 违反第十七条（M-03）— 缺少 4 名参加人姓名及业务关系</span>；其余 5 条 C-01～C-04 全部通过</p>
+      <p>· S3.07 当场追问：张睿补充 4 名参加人（周兰·信息中心主任、王建国·分管副总、陈志明·项目部经理、刘芳·技术主管）+ 业务目的（项目合作沟通）</p>
+      <p>· S3.09 比对通过，核验记录随附交财务（场景四过帐）</p>
+    </div>
+
+    <div class="verdict-box">
+      <p><b>S3.09 输出口径（与 master-scripts 一致）：</b>✅ 火车票 ×2 席别符合差旅标准 · ✅ 酒店在住宿标准内 · ✅ 餐费参加人已补齐，符合客户餐费标准 → 比对通过，核验记录随附交财务。</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
